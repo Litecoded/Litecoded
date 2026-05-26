@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @Litecoded
-- 👀 I’m interested in Python, java and Mysql data bass
+- 👀 I’m interested in Python, java, Node.js, Ai coding, Sql database 
 - 🌱 I’m currently working on www.litecoded.com.ng
 - 💞️ I’m looking for new friends
 - 📫 How to reach me +2349065541268 or chippluxcee@gmail.com
